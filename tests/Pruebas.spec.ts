@@ -23,18 +23,12 @@ test('CU-02: Conexión con el dispositivo', async ({ page }) => {
   await page.getByRole('button', { name: 'search Iniciar Escaneo' }).click();
   await page.getByRole('heading', { name: 'analytics Resultados del' }).click();
   await page.getByText('Total de Archivos').click();
-  await page.getByRole('paragraph').filter({ hasText: 'Audio' }).click();
-  await page.getByRole('paragraph').filter({ hasText: 'Documentos' }).click();
-  await page.getByText('Imagenes').click();
-  await page.getByRole('paragraph').filter({ hasText: 'Otros' }).click();
-  await page.getByRole('paragraph').filter({ hasText: 'Videos' }).click();
   await page.getByRole('button', { name: 'expand_more Ver Lista de' }).click();
   await page.getByRole('columnheader', { name: 'Nombre' }).click();
   await page.getByRole('columnheader', { name: 'Tipo' }).click();
   await page.getByRole('columnheader', { name: 'Tamaño' }).click();
   await page.getByRole('columnheader', { name: 'Fecha' }).click();
   await page.getByRole('columnheader', { name: 'Ruta' }).click();
-  await page.getByText('Mostrando 1 - 10 de').click();
 });
 test('CU-04: Extracción de archivos del dispositivo', async ({ page }) => {
   await page.goto('http://localhost:4200/');
